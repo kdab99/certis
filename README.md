@@ -1,15 +1,12 @@
-# SSL Search
+# Certis
+
 
 Hunt SSL Certificates for interesting keywords on major cloud service providers. 
 
 
-Details - https://medium.com/@harsh8v/ssl-search-a-tool-to-identify-infrastructure-and-discover-attack-surfaces-449c83269574
 
 
-### Installation
-```bash
-go install github.com/HarshVaragiya/sslsearch@latest
-```
+
 
 ## Features
 - Search Cloud Service Providers IP Ranges / Given IP CIDR for keywords in SSL Certificate Subject / SANs
@@ -31,7 +28,7 @@ go install github.com/HarshVaragiya/sslsearch@latest
 1. Identifying Infrastructure / Attack Surface for a given scope.
 2. Bug Bounty recon. 
 3. Scanning a whole CSP Region & Identifying Servers / Services of interest along with SSL certificate information.  
-4. Scanning the whole Internet / Country's CIDRs & Collecting JARM fingerprints / Server Headers along with SSL certificate information.
+4. Scanning the whole Internet or a Country's CIDRs and collecting JARM fingerprints or server Headers along with SSL certificate information.
 5. Finding Mail / RDP / Other services belonging to a target that use x509 certificates to secure connections. 
 
 
